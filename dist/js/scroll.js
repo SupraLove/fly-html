@@ -1,0 +1,2 @@
+document.addEventListener("DOMContentLoaded",(o=>{gsap.registerPlugin(ScrollTrigger,ScrollSmoother)})),ScrollSmoother.create({smooth:1.5,effects:!0,smoothTouch:.1,normalizeScroll:!0}),gsap.from(".fade-in",{y:50,opacity:0,duration:.5,ease:"power2.out",stragger:.3});
+//# sourceMappingURL=scroll.js.map
