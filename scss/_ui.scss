@@ -1,0 +1,60 @@
+.btn {
+	border-radius: 1.5rem;
+	background-color: $color-block;
+	padding: 0.4rem 0.8rem;
+	font-weight: 500;
+	box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+	transition: background-color 0.3s ease;
+
+	&:hover {
+		background-color: #f0efef;
+	}
+
+	&--primary {
+		background-color: #393847;
+		color: $color-block;
+		box-shadow: none;
+
+		&:hover {
+			background-color: $color-text;
+		}
+	}
+	&--premium {
+		background: linear-gradient(to bottom, #392d2f, #392928);
+		border: 1px solid rgba(255, 255, 255, 0.1);
+		transition: border-color 0.4s ease;
+
+		&:hover {
+			border: 1px solid rgba(255, 255, 255, 0.2);
+		}
+	}
+
+	&--gray {
+		background-color: #dcdde3;
+		color: #393847;
+		box-shadow: none;
+	}
+}
+
+.sub-title {
+	opacity: 0.7;
+	font-size: 1.1rem;
+	font-weight: 500;
+	text-transform: uppercase;
+}
+
+.section-title {
+	font-size: 7rem;
+	font-weight: 800;
+	line-height: 1.2;
+
+	> div {
+		font-weight: 400;
+		font-size: 6rem;
+	}
+}
+.description {
+	margin: 1rem 0 1.5rem;
+	font-size: 1.2rem;
+	font-weight: 500;
+}

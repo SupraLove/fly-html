@@ -1,0 +1,126 @@
+.apply {
+	&__grid {
+		display: grid;
+		grid-template-columns: 1fr 2.4fr 1fr;
+		grid-template-rows: 23rem 1fr;
+		gap: 2rem;
+	}
+	&__empty-wrapper {
+		display: grid;
+		grid-template-rows: 1fr 1fr;
+		height: 100%;
+		align-self: stretch;
+		grid-row: 1 / span 2;
+		gap: 2rem;
+	}
+	&__empty {
+		box-shadow: 0 2px 16px rgba(165, 165, 165, 0.409);
+		background-color: rgb(253, 253, 253);
+		border-radius: 1rem;
+		height: 100%;
+	}
+	&__main {
+		// grid-column: 3/4;
+		grid-row: 1 / span 2;
+		display: flex;
+		flex-direction: column;
+		gap: 1.5rem;
+	}
+	&__first-plane {
+		position: absolute;
+		right: -0.5rem;
+		top: -2rem;
+		max-width: 80%;
+		height: auto;
+	}
+	&__second-plane {
+		position: absolute;
+		left: -4rem;
+		top: -5rem;
+		max-width: 140%;
+		height: auto;
+	}
+	&__card {
+		box-shadow: 0 2px 16px rgba(0, 0, 0, 0.1);
+		background-color: $color-block;
+		border-radius: 2rem;
+		padding: 2rem;
+		position: relative;
+		display: flex;
+		flex-direction: column;
+		gap: 2rem;
+		overflow: hidden;
+		&--top {
+			min-height: 23rem;
+			justify-content: space-between;
+			> button {
+				width: max-content;
+			}
+		}
+		&--left {
+			background: linear-gradient(to bottom, #373135, #2d2023);
+			color: #fff;
+			align-items: center;
+			position: relative;
+			padding-top: 16rem;
+			> button {
+				width: max-content;
+				z-index: 2;
+			}
+		}
+		&--right {
+			background: #fff;
+			min-width: 320px;
+			min-height: 230px;
+			display: flex;
+			flex-direction: column;
+			justify-content: space-between;
+			gap: 1.5rem;
+		}
+	}
+	&__row {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 2rem;
+		width: 100%;
+	}
+	&__title {
+		font-size: 1.8rem;
+		font-weight: 600;
+		color: #232323;
+		line-height: 1.2;
+		text-align: center;
+		margin-bottom: 1rem;
+
+		&--light {
+			color: #fff;
+		}
+	}
+	&__chat {
+		display: flex;
+		flex-direction: column;
+		gap: 0.4rem;
+		margin-top: 1rem;
+	}
+	&__message {
+		padding: 0.7rem 1rem;
+		border-radius: 1rem;
+		font-size: 1rem;
+		width: 75%;
+		&--user {
+			background: #07adf8;
+			color: #fff;
+			align-self: flex-end;
+			margin-bottom: 0.3rem;
+			width: max-content;
+		}
+		&--system {
+			background: #e6e1e3;
+			color: #232323;
+			align-self: flex-start;
+		}
+	}
+	&__support {
+		margin-top: 0.6rem;
+	}
+}
